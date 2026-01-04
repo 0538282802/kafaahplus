@@ -1,0 +1,13 @@
+{
+  "name": "صيانة - Pro Maintenance",
+  "description": "منصة خدمات الصيانة المنزلية المتكاملة للجوال",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "permissions_description": {
+    "camera": "نحتاج للوصول للكاميرا لتصوير الأعطال وإرفاقها مع الطلب",
+    "geolocation": "نحتاج لتحديد موقعك بدقة لضمان وصول الفني إليك وتتبع مساره"
+  }
+}
